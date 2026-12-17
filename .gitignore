@@ -1,0 +1,22 @@
+# editor and OS
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# never commit these to a public repo
+*.env
+.env*
+*.pem
+*.age
+*.log
+secrets/
+evidence/
+raw/
+
+# generated / local-only
+__pycache__/
+.venv/
+photos/raw/
+photos/originals/
