@@ -1,6 +1,6 @@
 # Case study: commissioning a recoverable multi-node AI compute cluster
 
-**David Glass** · Oct 2026 – Present · TODO: add GitHub & LinkedIn URLs once new real-name GitHub handle is created
+**David Glass** · Aug 2026 – Present · [GitHub](https://github.com/davidglass-systems/aegis-cluster) · [LinkedIn](https://www.linkedin.com/in/davidglass-systems)
 
 *One-page summary. Link target for a resume. Full detail in the [README](README.md). Repository: `aegis-cluster`.*
 
