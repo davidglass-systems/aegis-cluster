@@ -70,6 +70,7 @@ Zones are separate network segments with no implicit trust between them. The age
 | Why I chose what I chose | [docs/decisions/](docs/decisions/) |
 | How changes are made safely | [docs/operations/](docs/operations/) |
 | What went wrong and what changed | [LESSONS.md](LESSONS.md) |
+| Runnable node health check (GPU, ZFS, NIC, disk, services) | [scripts/README.md](scripts/README.md), [scripts/node_health.py](scripts/node_health.py) |
 | Customer-facing problem to solution stories | [docs/case-studies/](docs/case-studies/) |
 
 ## Photos
